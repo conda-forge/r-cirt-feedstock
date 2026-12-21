@@ -3,7 +3,7 @@
 
 package:
   name: r-cirt
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 73de57164f3a7287451a4e6d972ceae6e398d37e36a29cd4dc58cc272d6816fb
 
 build:
-  number: 0
+  number: 1
 
   rpaths:
     - lib/R/lib/
